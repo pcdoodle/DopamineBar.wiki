@@ -1,4 +1,3 @@
 Welcome to the DopamineBar wiki!
 
-
-![](https://i.imgur.com/XbqdipI.mp4)
+![](https://imgur.com/a/Nw6HIRC)
