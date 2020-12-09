@@ -1,0 +1,2 @@
+Welcome to the DopamineBar wiki!
+image::https://imgur.com/a/Nw6HIRC.gifv[test]
